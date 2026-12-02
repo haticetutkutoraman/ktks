@@ -1,0 +1,8 @@
+KTKS TANITIM DEMOSU — Mac
+Bu paket V3 üretim kodunun kendisi değil, bağımsız etkileşimli tanıtım uygulamasıdır. Python standart kütüphanesi dışında bağımlılığı yoktur. Gerçek veri, yönetici anahtarı veya PostgreSQL kullanmaz. Oturumlar RAM'de tutulur; sunucu yeniden başlatılınca silinir. Aynı oturum linkiyle cihazlar 1,5 saniyelik sorgulama ile eşleşir; ses için öğretmen ekranında ses etkinleştirilmelidir. Yönetim özeti salt okunurdur; gerçek yetkilendirme/Excel/SignalR demosu değildir.
+1. ZIP'i Downloads klasörüne çıkarın.
+2. Terminal: cd ~/Downloads/KTKS_Canli_Demo && python3 server.py
+3. Başka terminal: brew install cloudflared (kurulu değilse)
+4. cloudflared tunnel --url http://127.0.0.1:5180
+5. Terminaldeki https://...trycloudflare.com adresini açın. Oluşan ?room=... bağlantısını kopyalayarak paylaşın. Her müşteri için ana adresi yeni açarak ayrı oturum oluşturabilirsiniz.
+6. Demo bittiğinde iki terminalde Control+C. Mac açık kalmalı. Link geçicidir; dış erişim burada doğrulanmamıştır. Linki bilen kişiler aynı demo oturumunda işlem yapabilir; gerçek veri girmeyin. 
